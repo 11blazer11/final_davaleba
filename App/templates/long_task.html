@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Long Task</title>
+</head>
+<body>
+
+<h1>Run Long Task</h1>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">
+        Start Task
+    </button>
+</form>
+
+{% if message %}
+    <p>{{ message }}</p>
+{% endif %}
+
+</body>
+</html>
